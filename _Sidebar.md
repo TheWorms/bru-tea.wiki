@@ -1,0 +1,31 @@
+**[Français](Home)**
+
+- [Installer](Installer)
+- [Associer la machine](Associer-la-machine)
+- [Infuser](Infuser)
+- [Minuteur](Minuteur)
+- [Mes thés](Mes-thés)
+- [Onglet Machine](Onglet-Machine)
+- [Demandes de la machine](Demandes-de-la-machine)
+- [Mises à jour](Mises-à-jour)
+- [Questions fréquentes](Questions-fréquentes)
+- [Fonctionnalités](Fonctionnalités)
+- [À venir](À-venir)
+- [Journal des versions](Journal-des-versions)
+- [Participer](Participer)
+
+**[English](English)**
+
+- [Installing](Installing)
+- [Pairing the machine](Pairing-the-machine)
+- [Brewing](Brewing)
+- [Timer](Timer)
+- [My teas](My-teas)
+- [Machine tab](Machine-tab)
+- [Machine requests](Machine-requests)
+- [Updates](Updates)
+- [FAQ](FAQ)
+- [Features](Features)
+- [Coming soon](Coming-soon)
+- [Changelog](Changelog)
+- [Contributing](Contributing)
